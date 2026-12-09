@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muebles S.A. - Productos</title>
+  <link rel="stylesheet" href="styles (1).css">
+</head>
+<body>
+
+  <header>
+    <img class="logo" src="muebles1.png" alt="Logo de Muebles S.A.">
+    
+    <div class="header-info">
+      <h1>MUEBLES S.A.</h1>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="nosotros.html">Nosotros</a>
+      </nav>
+    </div>
+
+    <button class="btn-carrito" onclick="toggleCarrito()">
+      🛒 Carrito <span id="cantidad">0</span>
+    </button>
+     <script src="programa.js"></script>
+  </header>
+
+  <div class="textoprincipal" id="nosotros">
+    <strong>Nuestros Productos</strong><br>
+    Elige lo mejor para tu hogar
+  </div>
+
+  <div class="contenedor" id="productos">
+
+    <div class="bloque">
+      <img src="muebles2.png" alt="Sillón para familia">
+      <h2>Sillón para familia</h2>
+      <p>Sillón amplio de tres plazas, ideal para compartir en familia.</p>
+      <div class="precio">$1,800</div>
+      <button class="btn-agregar" onclick="agregarProducto(1800, 'Sillón para familia')">Agregar</button>
+
+       <script src="programa.js"></script>
+    </div>
+
+    <div class="bloque">
+      <img src="muebles3.png" alt="Sillón individual">
+      <h2>Sillón individual</h2>
+      <p>Sillón cómodo y moderno, perfecto para espacios pequeños.</p>
+      <div class="precio">$2,800</div>
+      <button class="btn-agregar" onclick="agregarProducto(2800, 'Sillón individual')">Agregar</button>
+
+       <script src="programa.js"></script>
+    </div>
+
+    <div class="bloque">
+      <img src="muebles4.png" alt="Sillón reclinable">
+      <h2>Sillón reclinable</h2>
+      <p>Ideal para descansar y relajarse después de un largo día.</p>
+      <div class="precio">$1,800</div>
+      <button class="btn-agregar" onclick="agregarProducto(1800, 'Sillón reclinable')">Agregar</button>
+
+       <script src="programa.js"></script>
+    </div>
+
+    <div class="bloque">
+      <img src="muebles5.png" alt="Mesa de comedor">
+      <h2>Mesa de comedor</h2>
+      <p>Mesa de madera con seis sillas, ideal para reuniones familiares.</p>
+      <div class="precio">$1,800</div>
+      <button class="btn-agregar" onclick="agregarProducto(1800, 'Mesa de comedor')">Agregar</button>
+
+       <script src="programa.js"></script>
+    </div>
+
+    <div class="bloque">
+      <img src="muebles6.png" alt="Cama matrimonial">
+      <h2>Cama matrimonial</h2>
+      <p>Cama matrimonial con cabecera acolchada para mayor comodidad.</p>
+      <div class="precio">$1,800</div>
+      <button class="btn-agregar" onclick="agregarProducto(1800, 'Cama matrimonial')">Agregar</button>
+
+       <script src="programa.js"></script>
+    </div>
+
+    <div class="bloque">
+      <img src="muebles7.png" alt="Ropero">
+      <h2>Ropero</h2>
+      <p>Ropero espacioso con varios compartimentos para organizar tu ropa.</p>
+      <div class="precio">$1,800</div>
+      <button class="btn-agregar" onclick="agregarProducto(1800, 'Ropero')">Agregar</button>
+
+       <script src="programa.js"></script>
+    </div>
+
+    <div class="bloque">
+      <img src="muebles8.png" alt="Escritorio">
+      <h2>Escritorio</h2>
+      <p>Escritorio moderno y resistente para estudiar o trabajar desde casa.</p>
+      <div class="precio">$1,800</div>
+      <button class="btn-agregar" onclick="agregarProducto(1800, 'Escritorio')">Agregar</button>
+
+       <script src="programa.js"></script>
+    </div>
+
+    <div class="bloque">
+      <img src="muebles9.png" alt="Tocador">
+      <h2>Tocador</h2>
+      <p>Tocador con espejo y cajones para mantener tus accesorios ordenados.</p>
+      <div class="precio">$1,800</div>
+      <button class="btn-agregar" onclick="agregarProducto(1800, 'Tocador')">Agregar</button>
+
+       <script src="programa.js"></script>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 MUEBLES S.A. | Todos los derechos reservados<br>
+    Teléfono: +52 7352458995</p>
+  </footer>
+
+
+</body>
+</html>
