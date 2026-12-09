@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Muebles S.A.</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <img src="muebles1.png" alt="logo" width="60" style="margin-bottom:10px;">
+  <h1>MUEBLES S.A.</h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="productos.html>Productos</a>
+    <a href="#">Nosotros</a>
+    <a href="#">Contacto</a>
+  </nav>
+</header>
+
+<div class="textoprincipal">
+  Bienvenidos<br>
+  Todos nuestros productos
+</div>
+
+<div class="contenedor" id="productos">
+  <div class="bloque">
+    <img src="muebles2.png" alt="Sillón familia">
+    <h2>Sillón para familia</h2>
+    <p>Sillón de 3 metros de largo para familia</p>
+    <div class="precio">$4,500</div>
+    <button class="btn-agregar" onclick="agregarProducto(4500)">Agregar</button>
+  </div>
+
+  <div class="bloque">
+    <img src="muebles3.png" alt="Sillón individual">
+    <h2>Sillón individual</h2>
+    <p>Sillón individual apto para espacios chicos</p>
+    <div class="precio">$1,800</div>
+    <button class="btn-agregar" onclick="agregarProducto(1800)">Agregar</button>
+  </div>
+
+  <div class="bloque">
+    <img src="muebles4.png" alt="Sillón replegable">
+    <h2>Sillón replegable</h2>
+    <p>Apto para personas que quieren relajarse</p>
+    <div class="precio">$2,200</div>
+    <button class="btn-agregar" onclick="agregarProducto(2200)">Agregar</button>
+  </div>
+</div>
+
+<div class="carrito">
+  <h3>Carrito</h3>
+  <p>Productos agregados: <span id="cantidad">0</span></p>
+  <p><strong>Total: $<span id="total">0</span></strong></p>
+  <button class="btn-vaciar" onclick="vaciarCarrito()">Vaciar carrito</button>
+</div>
+
+<footer>
+  <p>©️ 2026 MUEBLES S.A. | Todos los derechos reservados<br>
+  Teléfono: +52 7352458995</p>
+</footer>
+
+<script>
+let total = 0;
+let cantidad = 0;
+
+function agregarProducto(precio) {
+  total += precio;
+  cantidad++;
+  document.getElementById("total").textContent = total.toLocaleString();
+  document.getElementById("cantidad").textContent = cantidad;
+}
+
+function vaciarCarrito() {
+  total = 0;
+  cantidad = 0;
+  document.getElementById("total").textContent = "0";
+  document.getElementById("cantidad").textContent = "0";
+}
+</script>
+
+</body>
+</html>
