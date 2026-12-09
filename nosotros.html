@@ -16,7 +16,7 @@
       <nav>
         <a href="index.html">Inicio</a>
         <a href="productos.html">Productos</a>
-        <a href="nosotros.html">Nosotros</a>
+        <a href="nosotros.html">Contacto</a>
       </nav>
     </div>
 
@@ -30,45 +30,56 @@
   </div>
 
   <div class="nosotros-contenido">
-    <h2>¿Quiénes somos?</h2>
-    <p>
+
+   <div class="info-contacto">
+      <h3>¿Quiénes somos?</h3>
+      <p>
       En <strong>Muebles S.A.</strong> nos dedicamos a diseñar y ofrecer muebles de alta calidad 
       para el hogar. Desde sillones y camas hasta mesas, roperos y escritorios, 
       buscamos que cada pieza combine comodidad, estilo y durabilidad.
-    </p>
-    <p>
+      </p>
+
+      <p>
       Contamos con más de 10 años de experiencia en el sector mueblero, 
       trabajando con materiales seleccionados y acabados cuidadosos para 
       que nuestros clientes disfruten de espacios más acogedores y funcionales.
-    </p>
+      </p>
+    </div>
+  
 
-    <h2>Nuestra misión</h2>
-    <p>
+
+   <div class="info-contacto">
+      <h3>Nuestra misión</h3>
+      <p>
       Ofrecer muebles accesibles, cómodos y de buen diseño que mejoren 
       la calidad de vida de las familias mexicanas, brindando siempre 
       un trato cercano y un servicio honesto.
-    </p>
+      </p>
+    </div>
+  
 
-    <h2>Nuestros valores</h2>
-    <p>
+   <div class="info-contacto">
+      <h3>Nuestros valores</h3>
+      <p>
       • Calidad en cada producto<br>
       • Atención personalizada<br>
       • Precios justos<br>
       • Compromiso con el cliente<br>
       • Diseño funcional y moderno
-    </p>
-
+      </p>
+    </div>
+  
     <div class="info-contacto">
       <h3>Contacto</h3>
       <p>
+        <p>
+        ¿Tienes alguna duda o quieres cotizar un mueble especial?<br>
+        ¡Contáctanos! Estamos para ayudarte.
+        </p>
         <strong>Teléfono:</strong> +52 735 245 8995<br>
         <strong>Correo:</strong> contacto@muebless.com<br>
         <strong>Horario de atención:</strong> Lunes a Sábado de 9:00 a.m. a 7:00 p.m.<br>
         <strong>Ubicación:</strong> Ciudad de México y alrededores (envíos a domicilio)
-      </p>
-      <p>
-        ¿Tienes alguna duda o quieres cotizar un mueble especial?<br>
-        ¡Contáctanos! Estamos para ayudarte.
       </p>
     </div>
   </div>
@@ -77,50 +88,6 @@
     <p>© 2026 MUEBLES S.A. | Todos los derechos reservados<br>
     Teléfono: +52 7352458995</p>
   </footer>
-
-  <script>
-    let total = Number(localStorage.getItem("total")) || 0;
-    let cantidad = Number(localStorage.getItem("cantidad")) || 0;
-    let productos = JSON.parse(localStorage.getItem("productos")) || [];
-
-    document.getElementById("cantidad").textContent = cantidad;
-
-    function guardarCarrito() {
-      localStorage.setItem("total", total);
-      localStorage.setItem("cantidad", cantidad);
-      localStorage.setItem("productos", JSON.stringify(productos));
-    }
-
-    function toggleCarrito() {
-      if (cantidad === 0) {
-        alert("El carrito está vacío.");
-        return;
-      }
-
-      let lista = "";
-      for (let i = 0; i < productos.length; i++) {
-        lista += (i + 1) + ". " + productos[i] + "\n";
-      }
-
-      let mensaje = "Productos en tu carrito:\n" + lista +
-                    "\nCantidad: " + cantidad +
-                    "\nTotal: $" + total.toLocaleString() +
-                    "\n\n¿Deseas vaciar el carrito?";
-
-      if (confirm(mensaje)) {
-        vaciarCarrito();
-      }
-    }
-
-    function vaciarCarrito() {
-      total = 0;
-      cantidad = 0;
-      productos = [];
-      guardarCarrito();
-      document.getElementById("cantidad").textContent = "0";
-      alert("Carrito vaciado correctamente.");
-    }
-  </script>
 
 </body>
 </html>
